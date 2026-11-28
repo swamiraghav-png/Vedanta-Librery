@@ -14,6 +14,8 @@ To present Yoga Vāsiṣṭha with clarity and contemplation.
 To share Hindi and English reflections for seekers of different backgrounds.
 To create a living archive where ancient wisdom continues to inspire modern hearts.
 Contents
+
+📚 [Browse by Sarga · सर्ग के अनुसार पढ़ें](Browse-by-Sarga.md)
 📚 Yoga Vāsiṣṭha
 
 Chapter-wise reflections, translations, and contemplative essays.
