@@ -22,6 +22,9 @@ Chapter-wise reflections, translations, and contemplative essays.
 
 🌅 Daily Satsangh
 
+[भगवान् को कहाँ खोजूँ, जब सब कुछ वही हैं?](LVL_Bhagavan_Ko_Kahan_Khojun.md)  
+[PDF](LVL_Bhagavan_Ko_Kahan_Khojun.pdf) · [Word](LVL_Bhagavan_Ko_Kahan_Khojun.docx) · [Banner PNG](LVL_Bhagavan_Ko_Kahan_Khojun_Banner.png)
+
 Short reflections and spiritual insights drawn from study, experience, and meditation.
 
 🕉️ Vedantic Pearls
